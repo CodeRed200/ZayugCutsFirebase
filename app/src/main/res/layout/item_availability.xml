@@ -1,0 +1,319 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/availabilityCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_dashboard_card"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <!-- ================================= -->
+    <!-- DATE AND AVAILABILITY TYPE -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- CALENDAR ICON -->
+
+        <TextView
+            android:layout_width="47dp"
+            android:layout_height="47dp"
+            android:background="@drawable/bg_quick_icon"
+            android:gravity="center"
+            android:text="▦"
+            android:textColor="#68452F"
+            android:textSize="24sp"/>
+
+        <!-- DATE DETAILS -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvAvailabilityDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="November 25, 2026"
+                android:textColor="#2C211A"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvAvailabilityDay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Wednesday"
+                android:textColor="#82756A"
+                android:textSize="11sp"/>
+
+        </LinearLayout>
+
+        <!-- AVAILABILITY TYPE -->
+
+        <TextView
+            android:id="@+id/tvAvailabilityType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_quick_icon"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:text="Day off"
+            android:textColor="#68452F"
+            android:textSize="10sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- DIVIDER -->
+    <!-- ================================= -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="13dp"
+        android:background="#E7DDD2"/>
+
+
+    <!-- ================================= -->
+    <!-- TIME INFORMATION -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:id="@+id/layoutAvailabilityTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TIME PERIOD"
+            android:textColor="#82756A"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <!-- START TIME -->
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="START TIME"
+                    android:textColor="#A3978B"
+                    android:textSize="9sp"/>
+
+                <TextView
+                    android:id="@+id/tvAvailabilityStart"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="09:00 AM"
+                    android:textColor="#2C211A"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+            <!-- ARROW -->
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="→"
+                android:textColor="#C59A70"
+                android:textSize="20sp"/>
+
+            <!-- END TIME -->
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="END TIME"
+                    android:textColor="#A3978B"
+                    android:textSize="9sp"/>
+
+                <TextView
+                    android:id="@+id/tvAvailabilityEnd"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="12:00 PM"
+                    android:textColor="#2C211A"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- FULL DAY INDICATOR -->
+
+    <TextView
+        android:id="@+id/tvAvailabilityFullDay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F8E5E2"
+        android:gravity="center"
+        android:padding="12dp"
+        android:text="FULL-DAY CLOSURE"
+        android:textColor="#A84338"
+        android:textSize="11sp"
+        android:textStyle="bold"
+        android:visibility="gone"/>
+
+
+    <!-- ================================= -->
+    <!-- NOTES -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:id="@+id/layoutAvailabilityNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:background="#F5F1EB"
+        android:orientation="vertical"
+        android:padding="11dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="NOTES"
+            android:textColor="#82756A"
+            android:textSize="9sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvAvailabilityNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Personal appointment"
+            android:textColor="#68452F"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- ACTIVE / INACTIVE STATUS -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/viewAvailabilityStatusDot"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/bg_service_active_dot"/>
+
+        <TextView
+            android:id="@+id/tvAvailabilityStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="7dp"
+            android:text="Active"
+            android:textColor="#2F7757"
+            android:textSize="11sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- DIVIDER -->
+    <!-- ================================= -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="13dp"
+        android:layout_marginBottom="12dp"
+        android:background="#E7DDD2"/>
+
+
+    <!-- ================================= -->
+    <!-- ACTION BUTTONS -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnEditAvailability"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#EFE5DA"
+            android:minHeight="0dp"
+            android:text="Edit"
+            android:textAllCaps="false"
+            android:textColor="#68452F"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnDeleteAvailability"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:backgroundTint="#F8E5E2"
+            android:minHeight="0dp"
+            android:text="Remove"
+            android:textAllCaps="false"
+            android:textColor="#A84338"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</LinearLayout>

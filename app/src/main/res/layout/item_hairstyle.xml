@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/hairstyleCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_dashboard_card"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- HAIRSTYLE INFORMATION -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- STYLE ICON -->
+
+        <TextView
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_quick_icon"
+            android:gravity="center"
+            android:text="✂"
+            android:textColor="#68452F"
+            android:textSize="23sp"/>
+
+        <!-- STYLE NAME -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvHairstyleName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Low Fade"
+                android:textColor="#2C211A"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:maxLines="2"
+                android:ellipsize="end"/>
+
+            <TextView
+                android:id="@+id/tvHairstyleSubtitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Haircut style option"
+                android:textColor="#82756A"
+                android:textSize="11sp"/>
+
+        </LinearLayout>
+
+        <!-- STATUS INDICATOR -->
+
+        <View
+            android:id="@+id/viewHairstyleStatusDot"
+            android:layout_width="9dp"
+            android:layout_height="9dp"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_service_active_dot"/>
+
+    </LinearLayout>
+
+    <!-- DIVIDER -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="12dp"
+        android:background="#E7DDD2"/>
+
+    <!-- VISIBILITY STATUS -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="CUSTOMER BOOKING VISIBILITY"
+            android:textColor="#82756A"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.05"/>
+
+        <TextView
+            android:id="@+id/tvHairstyleStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_quick_icon"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:text="Active"
+            android:textColor="#68452F"
+            android:textSize="10sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+    <!-- ACTION BUTTONS -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:orientation="horizontal">
+
+        <!-- EDIT BUTTON -->
+
+        <Button
+            android:id="@+id/btnEditHairstyle"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#EFE5DA"
+            android:minHeight="0dp"
+            android:text="Edit style"
+            android:textAllCaps="false"
+            android:textColor="#68452F"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <!-- REMOVE BUTTON -->
+
+        <Button
+            android:id="@+id/btnDeleteHairstyle"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:backgroundTint="#F8E5E2"
+            android:minHeight="0dp"
+            android:text="Remove"
+            android:textAllCaps="false"
+            android:textColor="#A84338"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+</LinearLayout>

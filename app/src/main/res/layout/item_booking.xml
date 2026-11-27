@@ -1,0 +1,455 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/bookingCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:background="@drawable/bg_dashboard_card"
+    android:orientation="vertical"
+    android:padding="15dp">
+
+    <!-- ================================= -->
+    <!-- CUSTOMER INFORMATION -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <!-- CUSTOMER AVATAR -->
+
+        <TextView
+            android:id="@+id/tvCustomerInitials"
+            android:layout_width="46dp"
+            android:layout_height="46dp"
+            android:background="@drawable/bg_quick_icon"
+            android:gravity="center"
+            android:text="CH"
+            android:textColor="#68452F"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <!-- CUSTOMER DETAILS -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="11dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvCustomerName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Customer Name"
+                android:textColor="#2C211A"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+            <TextView
+                android:id="@+id/tvCustomerPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="09123456789"
+                android:textColor="#82756A"
+                android:textSize="11sp"/>
+
+            <TextView
+                android:id="@+id/tvCustomerEmail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="customer@email.com"
+                android:textColor="#A3978B"
+                android:textSize="10sp"
+                android:maxLines="1"
+                android:ellipsize="end"/>
+
+        </LinearLayout>
+
+        <!-- BOOKING STATUS -->
+
+        <TextView
+            android:id="@+id/tvBookingStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:background="@drawable/bg_booking_status"
+            android:paddingStart="9dp"
+            android:paddingEnd="9dp"
+            android:paddingTop="6dp"
+            android:paddingBottom="6dp"
+            android:text="Pending"
+            android:textColor="#8B5A13"
+            android:textSize="10sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- BOOKING REFERENCE -->
+    <!-- ================================= -->
+
+    <TextView
+        android:id="@+id/tvBookingId"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="13dp"
+        android:text="BOOKING ID: ZC-000001"
+        android:textColor="#A3978B"
+        android:textSize="10sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.06"/>
+
+
+    <!-- ================================= -->
+    <!-- DIVIDER -->
+    <!-- ================================= -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="11dp"
+        android:layout_marginBottom="12dp"
+        android:background="#E7DDD2"/>
+
+
+    <!-- ================================= -->
+    <!-- SERVICE AND PRICE -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SERVICE"
+                android:textColor="#82756A"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08"/>
+
+            <TextView
+                android:id="@+id/tvBookingService"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="Classic Haircut"
+                android:textColor="#2C211A"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SERVICE PRICE"
+                android:textColor="#82756A"
+                android:textSize="9sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.05"/>
+
+            <TextView
+                android:id="@+id/tvBookingPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="₱150.00"
+                android:textColor="#68452F"
+                android:textSize="17sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- HAIRCUT STYLE -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:id="@+id/layoutHaircutStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#F5F1EB"
+        android:orientation="horizontal"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Haircut style:"
+            android:textColor="#82756A"
+            android:textSize="11sp"/>
+
+        <TextView
+            android:id="@+id/tvBookingHaircutStyle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_weight="1"
+            android:text="Low Fade"
+            android:textColor="#68452F"
+            android:textSize="11sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- APPOINTMENT DATE AND TIME -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:orientation="horizontal">
+
+        <!-- DATE -->
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="APPOINTMENT DATE"
+                android:textColor="#82756A"
+                android:textSize="9sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvBookingDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="November 25, 2026"
+                android:textColor="#2C211A"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+        <!-- TIME -->
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TIME"
+                android:textColor="#82756A"
+                android:textSize="9sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvBookingTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="10:00 AM"
+                android:textColor="#2C211A"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- CUSTOMER NOTES -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:id="@+id/layoutBookingNotes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:background="#F5F1EB"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CUSTOMER NOTES"
+            android:textColor="#82756A"
+            android:textSize="9sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvBookingNotes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Customer appointment notes"
+            android:textColor="#68452F"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- ACTION DIVIDER -->
+    <!-- ================================= -->
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="12dp"
+        android:background="#E7DDD2"/>
+
+
+    <!-- ================================= -->
+    <!-- PENDING ACTIONS -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:id="@+id/layoutPendingActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="visible">
+
+        <Button
+            android:id="@+id/btnAccept"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#2F7757"
+            android:minHeight="0dp"
+            android:text="Accept"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnReject"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginStart="5dp"
+            android:backgroundTint="#A84338"
+            android:minHeight="0dp"
+            android:text="Reject"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- CONFIRMED ACTIONS -->
+    <!-- ================================= -->
+
+    <LinearLayout
+        android:id="@+id/layoutConfirmedActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/btnComplete"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1.1"
+            android:layout_marginEnd="3dp"
+            android:backgroundTint="#2F7757"
+            android:minHeight="0dp"
+            android:text="Complete"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnNoShow"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="1"
+            android:layout_marginStart="3dp"
+            android:layout_marginEnd="3dp"
+            android:backgroundTint="#82756A"
+            android:minHeight="0dp"
+            android:text="No-show"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold"/>
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_height="43dp"
+            android:layout_weight="0.9"
+            android:layout_marginStart="3dp"
+            android:backgroundTint="#A84338"
+            android:minHeight="0dp"
+            android:text="Cancel"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="10sp"
+            android:textStyle="bold"/>
+
+    </LinearLayout>
+
+
+    <!-- ================================= -->
+    <!-- TERMINAL STATUS / NO ACTIONS -->
+    <!-- ================================= -->
+
+    <TextView
+        android:id="@+id/tvNoBookingActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="10dp"
+        android:text="No further actions available"
+        android:textColor="#A3978B"
+        android:textSize="11sp"
+        android:visibility="gone"/>
+
+</LinearLayout>

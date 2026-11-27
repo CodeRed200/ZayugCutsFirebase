@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "829643869056",
+    "firebase_url": "https://zayug-cuts-b364e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "zayug-cuts-b364e",
+    "storage_bucket": "zayug-cuts-b364e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829643869056:android:bf0488a20267563ad94f65",
+        "android_client_info": {
+          "package_name": "com.example.zayugcuts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCauMKYHIaNwOhKwWRer_Zbm5T0zIxpaqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829643869056:android:fb9d78b8a1e59bb1d94f65",
+        "android_client_info": {
+          "package_name": "com.example.zayugcutsadmin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCauMKYHIaNwOhKwWRer_Zbm5T0zIxpaqs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

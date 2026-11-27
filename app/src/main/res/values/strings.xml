@@ -1,0 +1,166 @@
+<resources>
+    <string name="app_name">ZayugCuts</string>
+
+    <string-array name="booking_status_filters">
+        <item>All statuses</item>
+        <item>Pending confirmation</item>
+        <item>Confirmed</item>
+        <item>Completed</item>
+        <item>No-show</item>
+        <item>Cancelled</item>
+        <item>Rejected</item>
+    </string-array>
+    <string name="firebase_owner_email" translatable="false">ravengomopas@gmail.com</string>
+
+
+
+    <!-- Hairstyles screen -->
+    <string name="hairstyles_connection_error">Unable to connect to the owner dashboard.</string>
+    <string name="hairstyles_load_error">Unable to load hairstyles: %1$s</string>
+    <string name="hairstyles_added">Hairstyle added successfully.</string>
+    <string name="hairstyles_updated">Hairstyle updated successfully.</string>
+    <string name="hairstyles_removed">Hairstyle removed successfully.</string>
+    <string name="hairstyles_add_error">Unable to add hairstyle: %1$s</string>
+    <string name="hairstyles_prepare_error">Unable to prepare hairstyle: %1$s</string>
+    <string name="hairstyles_update_error">Update failed: %1$s</string>
+    <string name="hairstyles_status_error">Unable to update status: %1$s</string>
+    <string name="hairstyles_delete_error">Unable to remove hairstyle: %1$s</string>
+
+    <string name="hairstyles_dialog_add_title">Add haircut style</string>
+    <string name="hairstyles_dialog_edit_title">Edit haircut style</string>
+    <string name="hairstyles_field_label">HAIRSTYLE NAME</string>
+    <string name="hairstyles_name_hint">Example: Taper Fade</string>
+    <string name="hairstyles_active_checkbox">Available for customer bookings</string>
+    <string name="hairstyles_cancel">Cancel</string>
+    <string name="hairstyles_add_button">Add Style</string>
+    <string name="hairstyles_save_button">Save Changes</string>
+
+    <string name="hairstyles_name_required">Please enter a hairstyle name.</string>
+    <string name="hairstyles_name_too_long">Maximum length is 100 characters.</string>
+    <string name="hairstyles_duplicate">This hairstyle already exists.</string>
+
+    <string name="hairstyles_available">Available haircut option</string>
+    <string name="hairstyles_hidden_description">Currently hidden from customer bookings</string>
+    <string name="hairstyles_active_tap">Active · Tap to hide</string>
+    <string name="hairstyles_hidden_tap">Hidden · Tap to activate</string>
+    <string name="hairstyles_active_description">Active. Tap to hide this hairstyle.</string>
+    <string name="hairstyles_hidden_content_description">Hidden. Tap to activate this hairstyle.</string>
+
+    <string name="hairstyles_available_toast">%1$s is now available for bookings.</string>
+    <string name="hairstyles_hidden_toast">%1$s is now hidden from bookings.</string>
+    <string name="hairstyles_summary">%1$d active · %2$d hidden</string>
+
+    <string name="hairstyles_empty_search">No haircut styles match "%1$s".</string>
+    <string name="hairstyles_empty_message">Add haircut styles that customers can choose when booking.</string>
+
+    <string name="hairstyles_delete_title">Remove hairstyle?</string>
+    <string name="hairstyles_delete_message">Are you sure you want to remove "%1$s"? Customers will no longer see this style.</string>
+    <string name="hairstyles_keep">Keep</string>
+    <string name="hairstyles_remove">Remove</string>
+
+    <string name="more_owner_fallback">Cesar Hinampas</string>
+    <string name="more_logout_title">Sign out of Zayug Cuts?</string>
+    <string name="more_logout_message">Are you sure you want to sign out? You will need to sign in again to manage your shop.</string>
+    <string name="more_logout_cancel">Stay signed in</string>
+    <string name="more_logout_confirm">Sign Out</string>
+    <string name="more_messenger_error">Unable to open Facebook Messenger.</string>
+
+
+    <!-- Services screen -->
+    <string name="services_summary">%1$d visible · %2$d hidden</string>
+    <string name="services_load_error">Unable to load services: %1$s</string>
+    <string name="services_unknown_error">Unknown error</string>
+    <string name="services_load_empty_error">Unable to load services. Check your internet connection and try again.</string>
+    <string name="services_empty_message">Add your first service to display it here.</string>
+
+    <!-- Service form -->
+    <string name="services_name_label">Service name</string>
+    <string name="services_name_hint">Enter service name</string>
+    <string name="services_price_label">Price (PHP)</string>
+    <string name="services_price_hint">Enter price (PHP)</string>
+    <string name="services_description_label">Description</string>
+    <string name="services_description_hint">Describe this service</string>
+    <string name="services_visible_checkbox">Visible on customer website</string>
+
+    <!-- Service dialog -->
+    <string name="services_add_title">Add new service</string>
+    <string name="services_edit_title">Edit service</string>
+    <string name="services_cancel">Cancel</string>
+    <string name="services_add">Add service</string>
+    <string name="services_save_changes">Save changes</string>
+    <string name="services_saving">Saving...</string>
+    <string name="services_try_again">Try again</string>
+
+    <!-- Validation -->
+    <string name="services_name_required">Enter a service name</string>
+    <string name="services_name_too_long">Maximum 100 characters</string>
+    <string name="services_price_invalid">Enter a valid non-negative price</string>
+    <string name="services_description_too_long">Maximum 500 characters</string>
+    <string name="services_duplicate_name">A service with this name already exists</string>
+
+    <!-- Service actions -->
+    <string name="services_updated">Service updated successfully.</string>
+    <string name="services_added">Service added successfully.</string>
+    <string name="services_save_error">Unable to save service: %1$s</string>
+    <string name="services_delete_title">Delete service?</string>
+    <string name="services_delete_message">Are you sure you want to delete %1$s? This service will no longer appear on the customer website.</string>
+    <string name="services_delete">Delete</string>
+    <string name="services_deleted">Service deleted successfully.</string>
+    <string name="services_delete_error">Unable to delete service: %1$s</string>
+
+    <!-- Service card -->
+    <string name="services_price_format">₱%1$,.2f</string>
+    <string name="services_no_description">No description provided.</string>
+    <string name="services_visible_status">Visible on customer website</string>
+    <string name="services_hidden_status">Hidden from customer website</string>
+
+    <!-- Booking connection -->
+    <string name="bookings_connection_error">Unable to load bookings. Check your internet connection and Firestore permissions.</string>
+    <string name="bookings_connection_warning">Live connection unavailable. Previously loaded bookings are still displayed.</string>
+
+    <!-- Booking results -->
+    <string name="bookings_result_all">All bookings</string>
+    <string name="bookings_result_filtered">%1$d results</string>
+    <string name="bookings_empty_search">No bookings match your search. Try another name, phone number, or service.</string>
+    <string name="bookings_empty_filter">There are no bookings with the %1$s status.</string>
+    <string name="bookings_empty_default">Customer appointments will appear here.</string>
+
+    <!-- Booking card -->
+    <string name="bookings_customer_fallback">Customer</string>
+    <string name="bookings_reference_format">BOOKING ID: %1$s</string>
+    <string name="bookings_service_fallback">Service not specified</string>
+    <string name="bookings_no_actions_format">This booking is %1$s. No further actions are available.</string>
+    <string name="bookings_date_not_set">Date not set</string>
+    <string name="bookings_time_not_set">Time not set</string>
+
+    <!-- Booking details -->
+    <string name="booking_details_title">Appointment details</string>
+    <string name="booking_detail_reference">Booking reference: %1$s</string>
+    <string name="booking_detail_customer">Customer: %1$s</string>
+    <string name="booking_detail_phone">Phone: %1$s</string>
+    <string name="booking_detail_email">Email: %1$s</string>
+    <string name="booking_detail_service">Service: %1$s</string>
+    <string name="booking_detail_hairstyle">Haircut style: %1$s</string>
+    <string name="booking_detail_price">Price: %1$s</string>
+    <string name="booking_detail_date">Date: %1$s</string>
+    <string name="booking_detail_time">Time: %1$s</string>
+    <string name="booking_detail_status">Status: %1$s</string>
+    <string name="booking_detail_notes">Notes: %1$s</string>
+    <string name="bookings_not_provided">Not provided</string>
+    <string name="bookings_no_notes">No additional notes</string>
+    <string name="bookings_close">Close</string>
+
+    <!-- Booking status updates -->
+    <string name="booking_confirm_update_title">Confirm booking update</string>
+    <string name="booking_confirm_update_message">Update %1$s’s booking status to %2$s?</string>
+    <string name="bookings_keep_booking">Keep booking</string>
+    <string name="bookings_continue">Continue</string>
+    <string name="bookings_missing_row">Booking row number is missing. The backend needs a valid row number to update this booking.</string>
+    <string name="bookings_session_expired">Your owner session has expired. Please sign in again.</string>
+    <string name="bookings_update_failed">Unable to update the booking.</string>
+    <string name="bookings_update_success">Booking %1$s was updated to %2$s.</string>
+    <string name="bookings_update_error">Unable to update booking: %1$s</string>
+    <string name="bookings_unknown_error">Unknown error</string>
+
+
+</resources>
