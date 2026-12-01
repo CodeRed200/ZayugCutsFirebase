@@ -21,7 +21,7 @@ class MoreFragment : Fragment(R.layout.fragment_more) {
 
     companion object {
         private const val APPS_SCRIPT_URL =
-            "https://script.google.com/macros/s/AKfycbzgPWj5Bcv6ngYQOZovHyn7Q--PUGLEqm_rJjzA7dZugcwhPMf3u6GOY_aG1yVOLLEQ/exec"
+            "https://script.google.com/macros/s/AKfycbwf2QCHuvZvNMU9QOzNSkrYanwuDGzarOks8Bg7mEoNQljcL8tIIHRrnzZBYfMKwuxH/exec"
 
         // Facebook Messenger Android package
         private const val MESSENGER_PACKAGE = "com.facebook.orca"
